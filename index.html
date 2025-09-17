@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hopia Hotel — Experience the Exceptional</title>
+  <meta name="description" content="Hopia Hotel - Exceptional hospitality, mouth-watering menu, and beautiful interiors." />
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Hopia Hotel logo" class="logo" />
+        <div class="brand-text">
+          <h1 class="site-title">Hopia Hotel</h1>
+          <p class="tagline">Hopia: Experience the Exceptional</p>
+        </div>
+      </div>
+
+      <button id="navToggle" class="nav-toggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <h2>Welcome to Hopia Hotel</h2>
+        <p class="lead">Warmth, comfort, and genuine hospitality — from check-in to farewell.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="menu.html">View Menu</a>
+          <a class="btn btn-outline" href="contact.html">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro container">
+      <h3>Our Promise</h3>
+      <p>Hopia was built on a simple dream: to create a place where every guest feels at home. Our journey has been guided by warmth, comfort, and genuine hospitality. From check-in to farewell, we hope you’ll love your stay — and our story.</p>
+    </section>
+
+    <section class="highlights container grid-3">
+      <article class="card">
+        <h4>Fresh Ingredients</h4>
+        <p>We source locally and prepare dishes that celebrate real flavour.</p>
+      </article>
+      <article class="card">
+        <h4>Comfortable Dining</h4>
+        <p>A calming interior and welcoming staff make every meal special.</p>
+      </article>
+      <article class="card">
+        <h4>Events & Catering</h4>
+        <p>Private events, small conferences, and tailored menus available.</p>
+      </article>
+    </section>
+
+    <section class="container featured">
+      <h3>Featured Dishes</h3>
+      <div class="grid-3">
+        <figure class="dish">
+          <img src="images/dish1.jpg" alt="Featured Dish 1" />
+          <figcaption>Grilled Herb Chicken</figcaption>
+        </figure>
+        <figure class="dish">
+          <img src="images/dish2.jpg" alt="Featured Dish 2" />
+          <figcaption>A look at our dessert Menu</figcaption>
+        </figure>
+        <figure class="dish">
+          <img src="images/interior2.jpg" alt="Dining Interior" />
+          <figcaption>Cozy Dining Interior</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Hopia Hotel — All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="privacy.html" class="small-muted">Privacy</a>
+        <a href="contact.html" class="small-muted">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Confirmation modal (hidden by default) -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button class="modal-close" aria-label="Close confirmation">&times;</button>
+      <h3>Thanks!</h3>
+      <p>Your message has been submitted. We'll get back to you shortly.</p>
+      <button class="btn btn-primary modal-ok">OK</button>
+    </div>
+  </div>
+
+  <script src="js/scripts.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery — Hopia Hotel</title>
+  <meta name="description" content="Hopia Hotel gallery — interior, exterior and dishes." />
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Hopia Hotel logo" class="logo" />
+        <div class="brand-text">
+          <h1 class="site-title">Hopia Hotel</h1>
+          <p class="tagline">Hopia: Experience the Exceptional</p>
+        </div>
+      </div>
+      <button id="navToggle" class="nav-toggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h2>Gallery</h2>
+    <p class="lead">A peek at our interiors, exterior, and dishes.</p>
+
+    <section class="gallery-grid" aria-live="polite">
+      <button class="gallery-item" data-full="images/interior1.jpg">
+        <img src="images/interior1.jpg" alt="Dining interior" />
+      </button>
+      <button class="gallery-item" data-full="images/interior2.jpg">
+        <img src="images/interior2.jpg" alt="Cozy booth seating" />
+      </button>
+      <button class="gallery-item" data-full="images/exterior1.jpg">
+        <img src="images/exterior1.jpg" alt="Exterior entrance" />
+      </button>
+      <button class="gallery-item" data-full="images/dish1.jpg">
+        <img src="images/dish1.jpg" alt="Signature dish 1" />
+      </button>
+      <button class="gallery-item" data-full="images/dish2.jpg">
+        <img src="images/dish2.jpg" alt="Signature dish 2" />
+      </button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-gallery"></span> Hopia Hotel — All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="privacy.html" class="small-muted">Privacy</a>
+        <a href="contact.html" class="small-muted">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal for gallery -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Close image">&times;</button>
+      <img src="" alt="" id="lightboxImage" />
+      <p id="lightboxCaption" class="small-muted"></p>
+    </div>
+  </div>
+
+  <script src="js/scripts.js" defer></script>
+</body>
+</html>

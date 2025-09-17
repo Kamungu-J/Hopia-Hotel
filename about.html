@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Hopia Hotel</title>
+  <meta name="description" content="About Hopia Hotel — our story, mission and hospitality." />
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Hopia Hotel logo" class="logo" />
+        <div class="brand-text">
+          <h1 class="site-title">Hopia Hotel</h1>
+          <p class="tagline">Hopia: Experience the Exceptional</p>
+        </div>
+      </div>
+      <button id="navToggle" class="nav-toggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="about-hero">
+      <h2>Our Story</h2>
+      <p class="lead">Hopia was built on a simple dream: to create a place where every guest feels at home.</p>
+    </section>
+
+    <section class="content-grid">
+      <article>
+        <h3>Warmth & Hospitality</h3>
+        <p>Our journey has been guided by warmth, comfort, and genuine hospitality. Every member of our team is trained to provide thoughtful, friendly service so you can relax and enjoy.</p>
+      </article>
+
+      <aside class="side-card">
+        <h4>From check-in to farewell</h4>
+        <p>We hope you’ll love your stay — and our story.</p>
+      </aside>
+    </section>
+
+    <section class="team container">
+      <h3>Meet the Team</h3>
+      <div class="grid-3">
+        <div class="profile card">
+          <img src="images/manager.JPG" alt="Manager photo" />
+          <h4>Nyambura Kamungu - Manager</h4>
+          <p>Committed to personal, memorable service.</p>
+        </div>
+        <div class="profile card">
+          <img src="images/head chef.png" alt="Chef photo" />
+          <h4>Clara Aguas- Head Chef</h4>
+          <p>Crafting local flavours with care.</p>
+        </div>
+        <div class="profile card">
+          <img src="images/events coordinator.png" alt="Events coordinator photo" />
+          <h4>Seth Riva- Events Coordinator</h4>
+          <p>Making your events effortless and joyful.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-about"></span> Hopia Hotel — All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="privacy.html" class="small-muted">Privacy</a>
+        <a href="contact.html" class="small-muted">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button class="modal-close" aria-label="Close confirmation">&times;</button>
+      <h3>Thanks!</h3>
+      <p>Your message has been submitted. We'll get back to you shortly.</p>
+      <button class="btn btn-primary modal-ok">OK</button>
+    </div>
+  </div>
+
+  <script src="js/scripts.js" defer></script>
+</body>
+</html>
