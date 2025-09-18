@@ -19,7 +19,7 @@ HOPIA HOTEL WEBSITE/
 │   ├── events coordinator.png
 │   ├── exterior1.jpg
 │   ├── favicon.ico
-│   ├── head chef.png
+│   ├── head chef.jpg
 │   ├── interior1.jpg
 │   ├── interior2.jpg
 │   ├── logo.png
@@ -64,7 +64,7 @@ You can host this website for free using GitHub Pages:
    git remote add origin https://github.com/your-username/hopia-hotel.git
    git push -u origin main
 
-2. Go to your repository on GitHub.
+2. Go to your repository on GitHub
    Navigate to **Settings > Pages**.
 
 3. Under **Source**, select the branch `main` and set the folder to `/root`.
@@ -73,4 +73,5 @@ You can host this website for free using GitHub Pages:
    GitHub will build your site, and after a few minutes, it will be live at:
 
    https://your-username.github.io/hopia-hotel/
-   
+    Live website 
+    https://hopia-hotel.netlify.app/
